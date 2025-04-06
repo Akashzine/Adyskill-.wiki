@@ -1,4 +1,4 @@
-Welcome to the Adyskill- wiki!
+## Welcome to the Adyskill- wiki!
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,13 +8,13 @@ Welcome to the Adyskill- wiki!
     <meta name="description" content="Free online tools for images and PDFs. Compress, convert, edit and optimize your files with our powerful web tools.">
     
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
-    
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <style>
         :root {
             --primary: #6c5ce7;
@@ -829,7 +829,7 @@ Welcome to the Adyskill- wiki!
                 </div>
                 
                 <div class="text-center" style="margin-top: 50px;">
-                    <a href="#" class="btn btn-primary btn-lg">
+                    <a href="#" class="btn btn-primary btn-lg"># ## 
                         <i class="fas fa-images"></i> View All Image Tools
                     </a>
                 </div>
